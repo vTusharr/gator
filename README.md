@@ -1,11 +1,10 @@
 # Gator
 
-Gator is a Command-Line RSS Feed Aggregator built in Go. It allows you to add feeds, fetch posts on a timer, follow different feeds as different users, and browse the latest posts directly from your terminal!
+Gator is a cli rss feed aggregator built in Go. It allows you to add feeds, fetch posts on a timer, follow different feeds as different users, and browse the latest posts directly from your terminal!
 
-## Prerequisites
-Before running Gator, you must have the following installed on your system:
-- **Go** (for compiling and installing the CLI)
-- **PostgreSQL** (as the backend data store for users, feeds, and posts)
+## prerequisites
+- **Go** 
+- **PostgreSQL**
 
 ## Installation
 
@@ -14,10 +13,16 @@ You can install the `gator` CLI directly onto your system using `go install`:
 ```bash
 go install github.com/vtusharr/gator@latest
 ```
-*(Alternatively, you can clone this repository and run `go install .` from the root directory).*
+*( you can also clone this repository and run `go install .` from the root directory).*
 
-## Configuration
-Gator requires a configuration file to know how to connect to your Postgres database. 
+If  prefer a faster binary footprint, you can compile the project using the included `makefile`:
+```bash
+make build
+```
+This generates an optimized binary in your current directory.
+
+## config
+Gator requires a configuration file to know how to connect to your postgres database. 
 
 Create a file in your home directory named `.gatorconfig.json`:
 ```bash
