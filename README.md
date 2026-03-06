@@ -15,7 +15,7 @@ go install github.com/vtusharr/gator@latest
 ```
 *( you can also clone this repository and run `go install .` from the root directory).*
 
-If  prefer a faster binary footprint, you can compile the project using the included `makefile`:
+If  prefer a faster binary footprint, you can compile the project using the included `makefile`(currently for amd_v3 ,change acc. to your micro-arch):
 ```bash
 make build
 ```
